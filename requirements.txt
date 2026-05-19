@@ -1,0 +1,6 @@
+streamlit>=1.33
+transformers>=4.41,<4.53.3
+torch
+nltk
+sentencepiece
+sacremoses
